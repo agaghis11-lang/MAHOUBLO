@@ -1,0 +1,6 @@
+{
+  "name": "MahoubloEduc",
+  "description": "Application mobile et hors connexion de gestion scolaire et pédagogique pour enseignants et directeurs d'école primaire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
